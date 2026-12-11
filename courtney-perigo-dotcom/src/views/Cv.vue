@@ -126,14 +126,14 @@ export default {
                 {
                     title: 'SVP, Director of Data Science and Analytics',
                     company: 'Empower Ocean Media',
-                    date: '2025 - Present',
-                    description: 'Lead Empower\'s data science and analytics practice and set technical direction for the agency\'s broader analytics organization. Built a production hierarchical Bayesian marketing mix modeling platform that guides media investment decisions across 50+ markets for clients including Whataburger, JD Sports, PetSmart, and Sprouts Farmers Market. Turned around a flagship measurement program under C-suite scrutiny and returned it from executive escalation to stable in nine weeks. Shipped the team\'s agentic AI infrastructure: a production MCP server gives data scientists and analysts AI-assistant access to production models, and an asynchronous scenario-execution service powers self-service budget optimization for planning teams.'
+                    date: '2025 - 2026',
+                    description: 'Led Empower\'s data science and analytics practice and set technical direction for the agency\'s broader analytics organization. Built a production hierarchical Bayesian marketing mix modeling platform that guided media investment decisions across 50+ markets for clients including Whataburger, JD Sports, PetSmart, and Sprouts Farmers Market. Turned around a flagship measurement program under C-suite scrutiny and returned it from executive escalation to stable in nine weeks. Shipped the team\'s agentic AI infrastructure: a production MCP server gave data scientists and analysts AI-assistant access to production models, and an asynchronous scenario-execution service powered self-service budget optimization for planning teams.'
                 },
                 {
                     title: 'CEO, Owner of Empire Sports Analytics (ESA)',
                     company: 'Empire Sports Analytics',
                     date: '2022 - Present',
-                    description: 'Founded ESA to build data products for the sports industry. Empire Legends, its baseball simulation game, gives every subscribing club its own AI beat writer: four newspaper-style editions a week, every fact computed by code before the model writes, checked by a critic that must cite the record, delivered at $2.33 per club per month after a 50% cost reduction. He owns the simulation engine, data pipeline, model prompts, product, and economics end to end. The architecture is written up on Medium.'
+                    description: 'Founded ESA to build data products for the sports industry. Empire Legends, its baseball simulation game, gives every subscribing club its own AI beat writer: four newspaper-style editions a week, every fact computed by code before the model writes, checked by a critic that must cite the record, delivered at $2.33 per club per month after a 50% cost reduction. He owns the simulation engine, data pipeline, model prompts, product, and economics end to end. The architecture is written up on Medium. In December 2026 ESA launched an AI connector as a paid plan: an MCP server that lets subscribers run its projections and lineup tools from Claude, ChatGPT, and other AI assistants.'
                 },
                 {
                     title: 'SVP, Executive Director of Data Sciences',
