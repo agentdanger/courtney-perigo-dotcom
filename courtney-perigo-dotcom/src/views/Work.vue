@@ -71,6 +71,22 @@ const cases = [
     ]
   },
   {
+    id: 'ai-connector',
+    eyebrow: 'AI connector',
+    title: 'A subscription product that runs inside Claude and ChatGPT, sold as its own plan',
+    where: 'Empire Sports Analytics, founder and owner. Launched December 2026.',
+    clients: ['esa'],
+    situation:
+      'Empire Sports sold its player projections, optimizer, and simulations only through its own app. The goal was to let a subscriber do the whole job, from the night\'s schedule to a finished set of rosters, inside the AI assistant they already pay for. Opening a paid product to outside assistants also invites scraping and shared logins, so the limits had to be in place before the plan went on sale.',
+    built:
+      'A Model Context Protocol server with 14 tools that cover the job end to end: schedules, player projections, model accuracy, roster optimization, simulation, same-day updates when a player is ruled out, and file export. Sign-in is OAuth 2.1 against the subscriber\'s existing account, each user is held to three sessions, and access follows the subscription, so a cancelled plan locks the tools. Per-user limits, a usage log, and a daily abuse monitor sit behind it. Before launch he took it through three outside security reviews, fixed the findings that held up against the source, and ran a red-team checklist against the live server.',
+    result:
+      'On sale December 9, 2026 at $49.95 a month, two days after the first build went live to a short allowlist. It works in Claude, ChatGPT, Grok, and Antigravity, and a subscriber can go from the schedule to a finished set of optimized rosters in one session.',
+    links: [
+      { label: 'The AI Connector at Empire Sports', href: 'https://empiresports.gg/ai-connector' }
+    ]
+  },
+  {
     id: 'next-to-buy',
     eyebrow: 'Predictive CRM',
     title: 'Next to Buy Tire: a model that predicts each customer\'s next purchase and brings it forward',
@@ -105,7 +121,7 @@ const cases = [
       <p class="eyebrow">Work</p>
       <h1>Case studies</h1>
       <p class="lede">
-        Six case studies from across the career. The <RouterLink to="/cv">CV</RouterLink> carries the full record.
+        Seven case studies from across the career. The <RouterLink to="/cv">CV</RouterLink> carries the full record.
       </p>
       <nav class="case-nav" aria-label="Case studies">
         <a v-for="c in cases" :key="c.id" :href="'#' + c.id">{{ c.eyebrow }}</a>

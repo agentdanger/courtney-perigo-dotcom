@@ -102,7 +102,7 @@ const proofs = [
     <div class="container">
       <div class="section-head">
         <h2>Three results, named and read</h2>
-        <router-link to="/work" class="card-link">All six case studies</router-link>
+        <router-link to="/work" class="card-link">All seven case studies</router-link>
       </div>
       <div class="grid grid-3">
         <article v-for="p in proofs" :key="p.id" class="card">
